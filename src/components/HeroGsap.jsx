@@ -187,7 +187,7 @@ const HeroGsap = () => {
 
                 {/* Top meta bar */}
                 <div className="hero-meta-top font-sans">
-                    <span className="meta-role-gsap">WEB &amp; FRONTEND DEVELOPER</span>
+                    <span className="meta-role-gsap">WEB &amp; FULL-STACK DEVELOPER</span>
                     <div className="meta-right-gsap">
                         <span className="meta-location-gsap">BASED IN ODISHA, INDIA</span>
                         {/* Rotating badge */}
